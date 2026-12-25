@@ -1,0 +1,7 @@
+Yabbook'un çevirisi için dil paketleri / language packs for the translation in Yabbook
+
+Paketler Mozilla'nındır (https://github.com/mozilla/translations) ve değiştirilmeden kopyalanmıştır (gzip ile sıkıştırılmış).
+The packs are Mozilla's, copied unchanged (compressed with gzip).
+
+This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
+distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/. (lisans-MPL-2.0.txt)
